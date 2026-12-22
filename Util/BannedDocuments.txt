@@ -1,0 +1,14 @@
+# --- config version 1.0 (2026-12-15) ---
+--- [ FreeCourseWeb.com ] ---
+--- [ CourseHulu.com ] ---
+--- [ DevCourseWeb.com ] ---
+[ FreeCourseWeb.com ]
+[ FreeCourseWeb.com ]
+[ CourseHulu.com ]
+[ DevCourseWeb.com ]
+---  ---
+.txt
+.mp4
+.pdf
+(1)
+~

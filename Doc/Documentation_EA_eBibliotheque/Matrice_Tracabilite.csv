@@ -1,0 +1,3 @@
+﻿"Exigence";"Fonctionnel";"Application";"Technique";"Test";"Statut"
+"/Model/Exigences_Et_Metier/EX-001 Saisir une commande";"Traiter_Commande, Passer_Commande";"Service_Commandes";"Commande, Serveur_Applicatif";"Test_Saisie_Commande";"COUVERTE"
+"/Model/Exigences_Et_Metier/EX-002 Archiver les commandes";"";"Service_Archivage";"";"Test_Archivage_Commandes";"COUVERTE"

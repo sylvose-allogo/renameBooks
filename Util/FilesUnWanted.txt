@@ -1,0 +1,66 @@
+# --- config version 1.0 (2026-12-15) ---
+# suppression
+*.tmp
+*.bak
+
+# audit seulement
+LOG:*.iso
+LOG:*.img
+LOG:*.epub
+
+[FreeCoursesOnline.Us]
+[FreeTutorials.Us]
+[HaxTech.me]
+Bonus Resources
+How you can help Team-FTU
+Please We Need Your Help at this Moment! -  [ FreeCourseWeb.com ]
+Please We Need Your Help at this Moment
+How to Support
+How you can help our Group
+How to Support [ FreeCourseWeb.com ] for Free
+Please Support FreeCourseWeb.com for Free!
+How you can help GetFreeCourses.Co
+only if needed when extracting
+only if needed when extracting + How to generate download links
+Please Support [ DevCourseWeb.com ] for Free!
+Please Support Us
+Please We Need Your Help at this Moment! -  [ FreeCourseWeb.com ]
+Udemy Course downloader
+Torrent Downloaded from Glodls.to
+Bonus Resources
+Important ! Readme
+TutsGalaxy.com
+Support Us for Free
+[DesireCourse.Com]
+Downloaded from HaxNode.net
+Downloaded from torrentgalaxy.to
+Torrent Downloaded from
+www.torrentkit.com
+Get Free Premium Accounts Daily On Our Discord Server!
+Torrent_downloaded_from_Demonoid_-_www.demonoid.pw
+MailDEV-SMTP-Server-Web-Interface-for-viewing-and-testing-emails-during-development
+Torrent_downloaded_from_Demonoid_-_www.demonoid.pw
+Downloaded from Demonoid - www.dnoid.to
+[TGx]Downloaded from torrentgalaxy.to
+Torrent downloaded from demonoid.pw
+Torrent Downloaded From ExtraTorrent.cc
+[TGx]Downloaded from torrentgalaxy.to
+TutsNode.com
+ECLiPSE
+DOWNLOAD free audiobook version
+uploads will cease (your support needed - urgent - goal)
+[CourseClub.NET]
+[FreeCourseSite.com]
+Torrent_downloaded_from_Demonoid_-_www.demonoid.pw
+free audiobook version
+uploads will cease (your support needed - urgent)
+READ THIS FIRST
+com.swt.helloworld.HelloworldApplicationTests
+javaLikeNames
+! Read Me !
+This torrent is downloaded from CracksHub.net
+MeTaLMaDNeSS_TeaM
+Important ! Readme
+[UdemyCourseDownloader]
+How to Support  for Free
+_-_
