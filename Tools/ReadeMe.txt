@@ -12,7 +12,7 @@ VERIFICATION DE 7-ZIP
 [OK] Executable : "D:\Data\7-Zip\7z.exe"
 
 ============================================================
-CREATION DES VOLUMES DE 1 GIO
+CRÉATION DES VOLUMES DE 1 GO POUR LES TESTS
 ============================================================
 Source      : "D:\Data\workspace\RenameBooks\Download.zip"
 Destination : "D:\Data\workspace\RenameBooks\Split"
