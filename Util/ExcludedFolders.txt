@@ -1,0 +1,9 @@
+# --- config version 1.0 (2026-12-15) ---
+# Dossiers ignorés
+
+Bibliotheque
+Library
+Backup
+Temp
+Quarantine
+.git

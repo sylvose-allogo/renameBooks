@@ -1,0 +1,3 @@
+﻿"Element";"GUID";"Nom";"Type";"Visibilite";"Multiplicite";"Defaut";"Notes"
+"/Model/Architecture/Commande";"{16CC2185-0C52-4a06-97A2-07713C3447F5}";"Montant";"Double";"Public";"1..1";"";""
+"/Model/Architecture/Commande";"{685560DB-64D5-484a-901E-E245EBF5F425}";"Numero";"String";"Public";"1..1";"";""
